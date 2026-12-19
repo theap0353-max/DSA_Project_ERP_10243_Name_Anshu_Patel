@@ -238,8 +238,8 @@ Insufficient stock; item not added.
 
 **Anshu Patel**
 ERP ID: RU-25-10243
-B.Tech in Computer Science & Engineering with Full Stack
-School of Computer Science and Engineering, Rungta International Skills University, Bhilai, Chhattisgarh
+B.Tech in Computer Science & Engineering 
+Rungta International Skills University, Bhilai, Chhattisgarh
 
 **Guide:** Mr. Abhijeet Dutta, SME
 **Course:** Data Structures and Algorithms (DSA), Session 2026-27
